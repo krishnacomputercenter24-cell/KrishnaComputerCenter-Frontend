@@ -1,0 +1,25 @@
+
+@import "tailwindcss";
+
+body {
+    font-family: 'Satoshi' !important;
+  }
+html{
+    scroll-behavior: smooth;
+}
+@supports (-webkit-touch-callout: none) {
+  /* iOS specific fixes */
+  .modal-container {
+    -webkit-overflow-scrolling: auto !important;
+  }
+}
+
+.modal-content {
+  touch-action: pan-y !important;
+  overscroll-behavior-y: contain !important;
+}
+body.modal-open {
+  overflow: hidden;
+  position: fixed;
+  width: 100%;
+}
